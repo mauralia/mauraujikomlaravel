@@ -1,5 +1,5 @@
 <!-- SECTION FOOTER -->
-          <footer class="bg-dark text-light pt-2 pb-2">
+<footer class="bg-dark text-light pt-2 pb-2 my-5">
   <div class="container">
     <div class="row">
       <div class="row my-3"> 
@@ -28,7 +28,7 @@
                   <i class="bi bi-twitter fs-4"></i>
                   <span class="ms-2">Twitter</span>
                 </a></li>
-                <li><a href="https://www.instagram.com/smkn4tasikmalaya/" target="_blank" rel="noopener" class="text-light">
+                <li><a href="https://www.instagram.com/smkn4tsmofficial/" target="_blank" rel="noopener" class="text-light">
                   <i class="bi bi-instagram fs-4"></i>
                   <span class="ms-2">Instagram</span>
                 </a></li>
@@ -46,7 +46,7 @@
           </div>
           <div class="row my-3"> 
             <div class="col-12 text-center">
-              &copy; 2025. All rights reserved. Rahma Sabila.
+              &copy; 2025. All rights reserved. Mauralia.
             </div>
           </div>
         </div>
