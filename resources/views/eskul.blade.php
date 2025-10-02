@@ -7,10 +7,10 @@
                 <h2>Ekstrakurikuler</h2>
                 <div class="row">
                   @foreach ($data as $item)
-                    <div class="col-4 text-center">
+                    <div class="col-3 text-center my-3">
                       <div class="card">
                         <div class="card-header ">
-                            <img src=" {{ $item-> foto }}" alt="" srcset="" width="100%" >
+                            <img src=" {{ $item-> foto }}" alt="" srcset="" width="60%" >
                         </div>
                         <div class="card-body">{{ $item-> judul }}</div>
                       </div>

@@ -70,47 +70,49 @@
         </div>
         <!-- TUTUP SECTION BERITA -->
 
-        <!-- SECTION GALERI --> 
-        <div class="row my-5">
-            <div class="col-12">
-                <h2>Galeri dll</h2>
-                <div class="row">
-                    <div class="col-3 mb-4">
-                        <div class="card">
-                            <div class="card-header p-0">
-                                <img src="profil/jurusan.jpg" alt="" srcset="" width="100%">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3 mb-4">
-                        <div class="card">
-                            <div class="card-header p-0">
-                                <img src="profil/rpl.jpg" alt="" srcset="" width="100%" >
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3 mb-4">
-                        <div class="card">
-                            <div class="card-header p-0">
-                            <img src="profil/tsm.jpg" alt="" srcset="" width="100%">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3 mb-4">
-                        <div class="card">
-                            <div class="card-header p-0">
-                                <img src="profil/tkj.jpg" alt="" srcset="" width="100%"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-12  text-center">
-                        <a href="/galeri" class="btn btn-outline-secondary">Baca Selengkapnya</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- TUTUP SECTION GALERI -->
+      <!-- Jurusan -->
+<h1 style="text-align:center; margin-bottom:40px; color:#222; font-weight:600;">Jurusan SMK Negeri 4 Tasikmalaya</h1>
+
+<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:30px; max-width:1000px; margin:auto; justify-items:center;">
+
+  <div style="background:#c1d0ff; border-radius:10px; border:1px solid #000; text-align:center; padding:30px 20px; width:250px;">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/tjkt.XeO8V4_I.png" alt="TKJ" style="width:100px; height:100px; object-fit:contain; margin-bottom:15px;">
+    <h3 style="font-size:1.2rem; margin:5px 0; color:#000; font-weight:600;">TKJ</h3>
+    <p style="font-size:0.95rem; color:#444; margin:0;">Teknik Komputer dan Jaringan</p>
+  </div>
+
+  <div style="background:#c9f4cd; border-radius:10px; border:1px solid #000; text-align:center; padding:30px 20px; width:250px;">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/pplg.DhbRSnK2.png" alt="PPLG" style="width:100px; height:100px; object-fit:contain; margin-bottom:15px;">
+    <h3 style="font-size:1.2rem; margin:5px 0; color:#000; font-weight:600;">PPLG</h3>
+    <p style="font-size:0.95rem; color:#444; margin:0;">Pengembangan Perangkat Lunak dan Gim</p>
+  </div>
+
+  <div style="background:#ffd4d4; border-radius:10px; border:1px solid #000; text-align:center; padding:30px 20px; width:250px;">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/tbsm.5YZNeyvV.png" alt="TSM" style="width:100px; height:100px; object-fit:contain; margin-bottom:15px;">
+    <h3 style="font-size:1.2rem; margin:5px 0; color:#000; font-weight:600;">TSM</h3>
+    <p style="font-size:0.95rem; color:#444; margin:0;">Teknik Sepeda Motor</p>
+  </div>
+
+</div>
+
+<div style="grid-column:1/-1; display:flex; justify-content:center; gap:30px; margin-top:20px;">
+
+  <div style="background:#ffe3c1; border-radius:10px; border:1px solid #000; text-align:center; padding:30px 20px; width:250px;">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/dkv.Btdc-HP2.png" alt="DKV" style="width:100px; height:100px; object-fit:contain; margin-bottom:15px;">
+    <h3 style="font-size:1.2rem; margin:5px 0; color:#000; font-weight:600;">DKV</h3>
+    <p style="font-size:0.95rem; color:#444; margin:0;">Desain Komunikasi Visual</p>
+  </div>
+
+  <div style="background:#a3a3a3; border-radius:10px; border:1px solid #000; text-align:center; padding:30px 20px; width:250px;">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/toi.BFD6ZBmB.png" alt="TOI" style="width:100px; height:100px; object-fit:contain; margin-bottom:15px;">
+    <h3 style="font-size:1.2rem; margin:5px 0; color:#000; font-weight:600;">TOI</h3>
+    <p style="font-size:0.95rem; color:#444; margin:0;">Teknik Otomasi Industri</p>
+  </div>
+
+</div>
+
+<!-- Jurusan -->
+
 
          <!-- SECTION STATISTIK -->
          
